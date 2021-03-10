@@ -11,10 +11,15 @@ Metodo 1:
 Usa l'opzione Archivio
  
 ● Avvia e avvia Outlook sul tuo computer.
+
 ● Fare doppio clic sulla scheda "File Cleanup tools Archive".
+
 ● Ora, seleziona gli elementi OST che desideri migrare.
+
 ● Quindi, sfoglia i dati nella posizione desiderata sul tuo sistema.
+
 ● Ora, premi "OK".
+
  
 Nota: ti avvisiamo di una limitazione importante di questo metodo poiché gli utenti non possono migrare gli elementi dei contatti OST e i file OST di dimensioni superiori a 2 GB nel rispettivo account Office 365.
  
