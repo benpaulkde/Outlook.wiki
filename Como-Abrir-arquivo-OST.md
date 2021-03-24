@@ -6,18 +6,26 @@ Conhecimento para abrir arquivo OST sem Outlook
 
 ● Arquivando dados OST para PST
 
+
 Sugerimos que você arquive seus arquivos OST diariamente, pois isso garante que o tamanho do arquivo OST não exceda. Abaixo, listamos as etapas para arquivar dados OST no PST:
 
+
 ● Clique em Ferramentas> Opções> AutoArquivar
+
 ● Clique na guia ‘Aplicar a todas as pastas’.
+
 ● Clique na guia Arquivo> Arquivo.
+
 ● Clique em ‘Executar’.
 
+
 ● Use o método de arrastar e soltar
+
 
 O usuário precisa fazer um novo arquivo PST no perfil do Outlook. Depois que o perfil é criado, eles precisam arrastar os dados do arquivo OST para o arquivo PST recém-criado. Ao arrastar, lembre-se de que você deve arrastar a pasta individual e não a pasta inteira.
 
 ● Use uma ferramenta de terceiros sem o Outlook
+
 
 Esta é uma das maneiras mais fáceis e confiáveis ​​de abrir arquivos OST sem o Outlook. Sugerimos que você opte por KDETools OST para PST Converter, pois garante a conversão segura de dados sem instalar o Outlook no sistema. O usuário pode mover facilmente seus arquivos OST para vários formatos de arquivo, como NSF, PST, PDF, HTML, EML, EMLX, MSG, Zimbra, Office 365, Exchange Server e etc. A ferramenta é integrada com recursos avançados e consiste no 'Conversão em lote' que facilita ao usuário mover vários arquivos de uma vez.
 
