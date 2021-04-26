@@ -7,11 +7,17 @@ How to Export OST to Gmail Manually?
 Export OST to Gmail Account Via the Archive Method
 
 ●	Open Outlook on your machine.
+
 ●	Now, click on the Tools tab.
+
 ●	Press on the Auto-Archive button.
+
 ●	Right-click on ‘OK’.
+
 ●	Browse at the location to store the ‘Auto-Archive’ file.
+
 ●	Double-click on OK.
+
 
 Go for a third-party tool that ensures a direct conversion of data from OST to gmail account. Using the manual method to export OST to Gmail is risky and complicated so go for KDETools OST to Gmail converter as it involves multiple advanced features. The software supports all versions of Windows and Outlook. Use the tool to directly export OST to Gmail account.  The software ensures a safe and fast conversion of data from OST to Gmail in no time. 
 
