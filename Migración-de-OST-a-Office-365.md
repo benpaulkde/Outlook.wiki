@@ -1,0 +1,3 @@
+La herramienta de migración de OST a Office 365 también es una mejor solución para realizar la conversión de OST a Exchange Online. El convertidor de OST a Office 365 ayuda al software a convertir todos los OST dañados, fuera de línea, IMAP, Hotmail, inaccesibles y Exchange Server a buzones de correo en la nube de Office 365. Junto con su herramienta, cargue y migre fácilmente OST a Office 365, Gmail, PST, Zimbra, OLM, MSG, EML, EMLX, Gmail, vCard, ICS, servidor de intercambio en vivo, MBOX, PDF, NSF, etc.
+Más información-
+**[Migración de OST a Office 365](https://www.kdetools.com/blog/import-ost-to-office365.html)**
