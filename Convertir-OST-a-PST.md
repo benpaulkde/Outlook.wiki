@@ -1,0 +1,3 @@
+La herramienta de conversión OST a PST mantiene la información del archivo OST de Outlook y ofrece características que incluyen múltiples opciones de búsqueda, filtro de rango de fechas, migración masiva, etc. Su herramienta de migración OST a PST proporciona una migración masiva sin esfuerzo de OST al buzón de correo de usuario de Office 365 con o sin suplantación derechos. Su herramienta para convertir en el nuevo Outlook PST y también migrar todos sus datos a varios formatos de archivo como PST, Zimbra, Office 365, Gmail, OLM, MSG, EML, EMLX, Gmail, vCard, ICS, servidor de intercambio en vivo, MBOX, PDF , NSF y etc.
+Más información-
+**[Convertir OST a PST](http://www.osttopst-converter.com/blog/how-to-convert-ost-to-pst.html)**
