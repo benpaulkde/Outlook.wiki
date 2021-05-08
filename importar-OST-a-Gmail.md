@@ -1,0 +1,3 @@
+PARA hacer clic en el icono de su cuenta de Google y seleccionar el botón Administrar su cuenta de Google e importar OST a Gmail a través del software de conversión de OST a Gmail. La herramienta OST a Gmail brinda la mejor conversión sin errores y convierte los datos OST múltiples a una cuenta de Gmail con archivo PST, servidor Live Exchange, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, Gmail , MBOX, etc.
+
+**[importar OST a Gmail](https://www.kdetools.com/ost/gmail/)**
