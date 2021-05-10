@@ -1,0 +1,4 @@
+Hervorragende Möglichkeit, das Open Source-Tool OST in PST konvertieren  zu verwenden, um die OST-Zugänglichkeit in das Microsoft Outlook-Format zu bringen und alle Postfachanhänge zu speichern. Es konvertiert einfach OST-Daten in Outlook PST und andere Dateiformate wie PST-Datei, Office 365-Konto, Zimbra, OLM, PST, MSG, EML, EMLX, Google Mail, vCard, ICS, Live-Austauschserver, MBOX, PDF, NSF und usw. Diese Software ist ein Dienstprogramm eines Drittanbieters und ermöglicht es dem Benutzer, vollständige Daten aus beschädigten OST-Dateien wiederherzustellen und in ein Outlook PST-Dateiformat zu konvertieren. Wählen Sie die Anwendung der OST-Konvertierung auf allen MS Outlook-Versionen bis 2016 mit vollständiger OST-Datenwiederherstellung....
+
+
+**[OST in PST konvertieren](https://www.kdetools.com/ost/de/)**
