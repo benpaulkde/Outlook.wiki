@@ -1,0 +1,3 @@
+The ost to pst converter full version tool offers fast and secures Conversion data from unable OST to PST outlook format and open corrupt OST files easily.. by helping its tool you can split large PST file after export OST files and also easily save including its formatting, structure, meta properties like To, Subject, CC, BCC, From etc. This OST to PST Converter Microsoft application gives the best error-free conversion and import the several OST files data to Outlook PST, PST file, Live Exchange server, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX, and etc.. 
+
+**[How to Convert OST to PST Manually](http://www.osttopst-converter.com/blog/how-to-convert-ost-to-pst.html)**
