@@ -1,0 +1,3 @@
+You can try ost to pst converter full version software. I hope this OST file converter software could help you out to export choose the many OST files to PST file and its advanced features to saving files in office 365, Live Exchange server, Gmail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX, and etc.. The ost to pst converter online tool is real and takes very less time in the whole migration. This ost to pst converter open source tool has one of the most simple and user-friendly interfaces.
+
+**[ost to pst converter full version](https://www.kdetools.com/blog/how-to-convert-ost-to-pst-manually.html)**
