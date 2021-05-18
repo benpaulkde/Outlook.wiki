@@ -1,0 +1,3 @@
+Vous pouvez essayer la version complète du logiciel de conversion ost en pst. J'espère que ce logiciel de conversion de fichiers OST pourra vous aider à exporter choisir les nombreux fichiers OST en fichier PST et ses fonctionnalités avancées pour enregistrer des fichiers dans Office 365, serveur Live Exchange, Gmail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX, etc. L'outil en ligne de conversion ost en pst est réel et prend très moins de temps dans toute la migration. Cet outil open source de conversion ost en pst possède l'une des interfaces les plus simples et les plus conviviales .------
+
+**[Convertisseur OST en PST](http://www.osttopst-converter.com/fr/convertir-ost-en-pst.html)**
