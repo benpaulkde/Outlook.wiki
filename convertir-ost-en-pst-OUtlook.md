@@ -1,0 +1,3 @@
+Obtenez cette conversion gratuite OST en PST qui peut facilement importer des fichiers OST dans les formats PST Outlook et plus d'autres types de fichiers différents tels que MBOX, HTML, Office 365, Gmail, Zimbra, Yahoo, MSG et le format VCF. Cet outil peut aider l'utilisateur à conserver les informations dans la composition originale. Tout cela fonctionne avec toutes les versions de MS Outlook. avec l'aide de ce logiciel, les utilisateurs peuvent récupérer des boîtes aux lettres OST telles que des e-mails, des pièces jointes, des tâches, des calendriers, des contacts, des notes, etc.
+
+**[convertir ost en pst](https://www.kdetools.com/ost/fr/)**
