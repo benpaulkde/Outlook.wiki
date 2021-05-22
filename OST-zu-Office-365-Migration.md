@@ -1,0 +1,2 @@
+
+Das **[OST zu Office 365 Migration](https://www.kdetools.com/de/ost/office365/)** -Tool ist eine sehr effektive und fortschrittliche Software, mit der beschädigte OST-Dateien repariert und in ein Office 365-Konto konvertiert werden können. Das Migrationstool für ost to Office 365 hilft auch dabei, gelöschte oder unzugängliche Outlook-Postfachelemente aus der OST-Datei wiederherzustellen und OST auf ein Office 365-Konto, eine PST-Datei, Office 365, einen Live Exchange-Server, Google Mail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX usw.
