@@ -1,0 +1,2 @@
+If you want to buy Free OST to PST converter then go with Free OST to PST Converter Software can save 30 items per folder and recover previously lost OST file data without harming them the user can migrate OST file to multiple many file formats like Outlook PST, Live Exchange Server, Zimbra, Gmail, vCard, ICS, OLM, MSG, EML, EMLX, MBOX, PDF, NSF, and etc. and many others. The data is not altered. Use these best features now and download a free demo of the software.
+**[How to Convert OST to PST](http://www.osttopst-converter.com/blog/how-to-convert-ost-to-pst.html)**
