@@ -1,0 +1,3 @@
+Если вы ищете решение для преобразования файлов OST в учетные записи Office 365, тогда этот инструмент преобразования OST в Office 365. Инструмент Opt OST to office 365 - безупречное решение для импорта данных из OST в учетную запись Office 365. Этот инструмент может без ошибок восстанавливать удаленные файлы OST в файлы Office 365. Этот инструмент быстро переносит файл OST в файл PST, Office 365, сервер Live Exchange, Gmail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX и т. Д.
+
+**[Конвертер OST в office 365](https://www.kdetools.com/ru/ost-B-pst.html)**
