@@ -1,0 +1,3 @@
+Najlepszy konwerter ost na pst z oprogramowania KDETools to najpopularniejsza nazwa rozwiązania OST to PST Converter z oprogramowania KDETools, które ma dobre funkcje do otwierania formatu OST na PST Outlook. To bezpłatne, nieograniczone oprogramowanie do konwersji ost na pst obsługuje systemy Windows 10, 8, 7, Vista, XP i MS Office 2016, 2013, 2010, 2007, 2003, 2002 (XP). Przeczytaj więcej informacji o tym oprogramowaniu ...
+
+**[Konwerter OST na PST](https://www.kdetools.com/ost/pl/)**
