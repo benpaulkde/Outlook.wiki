@@ -1,0 +1,3 @@
+Die Online-Software OST zu PST Konverter Software unterstützt Konvertierungselemente wie E-Mails, Kontakte, Chats, Aufgaben, Notizen, Journale und Termine aus der OST-Datei in das Outlook PST-Dateiformat. Es ist der richtige Weg, um OST in PST, Office 365, Live Exchange Server, Google Mail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX usw. zu exportieren Gute Möglichkeit zur selektiven Migration einzelner und mehrerer OST-Dateien in neue Outlook PST-Dateien.
+
+**[OST zu PST Konverter Software](https://www.kdetools.com/de/ost-zu-pst-konverter.html)**
