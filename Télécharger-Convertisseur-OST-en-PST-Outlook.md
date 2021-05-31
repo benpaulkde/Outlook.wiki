@@ -1,0 +1,3 @@
+Optez pour le logiciel de conversion OST en PST en ligne de KDETools, qui est entièrement capable de convertir le fichier OST en fichier PST avec enregistrer toutes les pièces jointes de la boîte aux lettres. Ce logiciel de conversion de fichiers OST est le meilleur outil pour exporter les données hors connexion Outlook du fichier OST vers PST. Ce logiciel restaure tous les fichiers OST, courriels, contacts, calendriers, tâches, notes, journaux, etc. du fichier OST au format Outlook PST.
+
+[Télécharger Convertisseur OST en PST](https://www.kdetools.com/fr/ost-en-pst-convertisseur.html)
