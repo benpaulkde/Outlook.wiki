@@ -1,0 +1,2 @@
+Se vuoi perdere le e-mail OST, devi accedere ai file OST su Outlook PST, quindi usa rapidamente lo strumento di conversione di file OST che può trasferire file in PST con molti formati di file come PST, file di Office 365 con Zimbra, Gmail, EML, EMLX, vCard, ICS, MSG, PST, server Live Exchange, MBOX e così via. La conversione da OST a PST è l'ultimo strumento in grado di importare senza problemi tutti i dati corrotti da MS Outlook e convertirli in file OST in PST.
+**[ convertire OST in PST](https://www.kdetools.com/ost/)**
