@@ -1,0 +1,3 @@
+---- Obtenez l'outil de conversion ost en pst pour convertir les composants de la boîte aux lettres OST en de nombreuses plates-formes telles que PST/Office 365/EML/MSG/HTML/PDF et MBOX. En dehors de cela, il est capable de récupérer des données à partir d'un fichier OST endommagé ou corrompu avec un seul bit de données et offre une compatibilité avec toutes les versions de Microsoft Outlook et Windows. Il supporte la version MS Outlook, et tous les utilisateurs ci-dessous téléchargent sa version de démonstration gratuite qui vous permet de convertir les premiers e-mails par dossier avant la version payante.
+
+[ convertisseur de fichier OST](https://www.kdetools.com/fr/ost-en-pst-convertisseur.html)
