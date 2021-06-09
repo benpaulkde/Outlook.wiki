@@ -1,0 +1,3 @@
+---- El software en línea de conversión de ost a pst ilimitado y gratuito puede exportar toda la base de datos de archivos OST con todos los elementos de su base de datos interna, como correos electrónicos, archivos adjuntos, calendarios, contactos, chats, horarios, tareas, notas, diarios, citas, etc. software para exportar con guardar el archivo OST convertido a PST y muchos otros formatos como PST, Office 365, Live Exchange Server, PST, Zimbra, Gmail, vCard, ICS, OLM, MSG, EML, EMLX, MBOX, PDF, NSF y etc.
+
+**[Descargar Convertidor de OST a pst Herramienta](http://www.osttopst-converter.com/blog/how-to-convert-ost-to-pst.html)**
