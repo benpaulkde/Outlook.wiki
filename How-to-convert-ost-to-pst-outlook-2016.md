@@ -1,0 +1,3 @@
+Fully satisfy you to convert OST to PST Outlook format with all attachments without any missing items by using this software which smoothly works to migration emails, mails from OST file to PST file. This tool  smoothly work to open & save OST file to PST file, Office 365 files , Zimbra, Gmail, EML, EMLX, vCard, ICS, MSG, PST, Live Exchange server, MBOX and etc.
+
+**[convert ost to pst manually](https://www.kdetools.com/news/ost/v6.0/ost-to-pst-converter-6.0-successfully-launched.html)**
