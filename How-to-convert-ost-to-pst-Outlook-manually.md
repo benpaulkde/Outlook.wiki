@@ -1,0 +1,3 @@
+OST  file converter tool does not make any changes while you convert the data from OST file to Outlook PST file format, office 365, Live Exchange server, Gmail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX, and etc. It is the unique way of OST converter freeware tool which has best Converter utility assistances you to repair damaged OST file and import single, multiple from OST to PST file
+
+**[convert ost to pst manually](https://www.kdetools.com/news/ost/v6.0/ost-to-pst-converter-6.0-successfully-launched.html)**
