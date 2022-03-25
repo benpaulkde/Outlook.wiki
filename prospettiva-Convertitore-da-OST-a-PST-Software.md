@@ -1,0 +1,3 @@
+Convertitore da ost a pst online gratuito per convertire OST inaccessibile in formato PST in pochi passaggi. Utilizzando il software Outlook OST to PST Converter ha un'opzione di filtro per gestire la data, la dimensione, il titolo, i dettagli e così via dopo la conversione dei file OST da ost a pst. Questo è il modo giusto per importare ost in PST, account Office 365, file pst, EML, EMLX, MSG, HTML, MHTML, MBOX, VCF, CSV, ICS, Live, Exchange Server, Zimbra, Gmail, Yahoo e così via.
+
+[prospettiva Convertitore da OST a PST Software](https://www.kdetools.com/ost/fr)
