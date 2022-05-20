@@ -26,4 +26,4 @@ O conversor OST para Gmail do KDETools é confiável e seguro para converter OST
 
 Resumo-Neste blog, mencionamos um guia detalhado sobre o método manual para converter dados de OST para Gmail e também sugerimos uma ferramenta automatizada para converter dados de OST para Gmail com segurança. Certifique-se de não arriscar a segurança de seus dados ao converter dados de OST para Gmail, portanto, certifique-se de optar por uma ferramenta automatizada para realizar a conversão de dados.
 
-**[importar ost para pst](https://www.kdetools.com/ost/pt/)**
+**[importar ost para Gmail](https://www.kdetools.com/ost/pt/)**
