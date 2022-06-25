@@ -1,0 +1,4 @@
+Avec l'aide de l'outil de conversion Outlook ost vers pst, vous pouvez convertir des fichiers simples ou multiples sans perturber l'intégrité de la base de données. Le logiciel gratuit de conversion de fichiers ost en pst pour transférer le fichier ost au nouveau format Outlook. Cet outil d'exportation OST est capable à 100% de restaurer les fichiers du fichier OST de MS Outlook et également d'exporter OST vers Office 365 et Exchange Server en direct. Importez le fichier PST exporté dans l'application Outlook pour accéder à tous vos e-mails, contacts, calendrier et pièces jointes, etc.
+convertisseur ost en pst
+
+[https://www.kdetools.com/ost/fr/](https://www.kdetools.com/ost/fr/)
